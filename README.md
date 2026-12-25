@@ -25,7 +25,7 @@
 
 ### `01 // WHOAMI`
 
-| ⚡ Focus | Details |
+| Focus | Details |
 | :--- | :--- |
 | **Education** | B.Tech in **AI & Data Science** @ Sri Venkateswaraa College of Technology, Chennai (`2027`) |
 | **Industry** | Ex-**Lead Backend Engineer @ Doctpro** · Ex-**Junior AI Intern @ Infosys Springboard** |
@@ -85,28 +85,18 @@
 
 ---
 
-### `04 // TROPHIES & LIVE TELEMETRY`
+### `04 // LIVE TELEMETRY`
 
 <div align="center">
 
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=Jagadeeshwar-18&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="100%" alt="GitHub Trophies" />
-
-<br/><br/>
-
 <!-- Stats & Top Languages -->
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jagadeeshwar-18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&count_private=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadeeshwar-18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jagadeeshwar-18&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&count_private=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadeeshwar-18&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,html&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
 
 <br/><br/>
 
 <!-- Streak Stats -->
 <img src="https://streak-stats.demolab.com?user=Jagadeeshwar-18&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-
-<br/><br/>
-
-<!-- Full-Width Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadeeshwar-18&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
